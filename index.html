@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>Scientific Calculator</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="calculator">
+
+<h2>Anjan's Scientific Calculator</h2>
+
+<div class="top-buttons">
+<button id="themeBtn">🌙</button>
+<button id="modeBtn">DEG</button>
+</div>
+
+<input type="text" id="display" />
+
+<div class="main">
+
+<div class="buttons">
+
+<button onclick="clearDisplay()">C</button>
+<button onclick="deleteLast()">DEL</button>
+<button onclick="append('%')">%</button>
+<button onclick="append('/')">÷</button>
+
+<button onclick="append('sin ')">sin</button>
+<button onclick="append('cos ')">cos</button>
+<button onclick="append('tan ')">tan</button>
+<button onclick="append('*')">×</button>
+
+<button onclick="append('asin ')">sin⁻¹</button>
+<button onclick="append('acos ')">cos⁻¹</button>
+<button onclick="append('atan ')">tan⁻¹</button>
+<button onclick="append('**')">xʸ</button>
+
+<button onclick="square()">x²</button>
+<button onclick="cube()">x³</button>
+<button onclick="append('(')">(</button>
+<button onclick="append(')')">)</button>
+
+<button onclick="memoryAdd()">M+</button>
+<button onclick="memorySubtract()">M-</button>
+<button onclick="memoryRecall()">MR</button>
+<button onclick="memoryClear()">MC</button>
+
+<button onclick="append('7')">7</button>
+<button onclick="append('8')">8</button>
+<button onclick="append('9')">9</button>
+<button onclick="append('+')">+</button>
+
+<button onclick="append('4')">4</button>
+<button onclick="append('5')">5</button>
+<button onclick="append('6')">6</button>
+<button onclick="append('-')">−</button>
+
+<button onclick="append('1')">1</button>
+<button onclick="append('2')">2</button>
+<button onclick="append('3')">3</button>
+<button onclick="calculate()">=</button>
+
+<button onclick="append('0')" class="zero">0</button>
+<button onclick="append('.')">.</button>
+
+</div>
+
+<div class="history-box">
+
+<h3>History</h3>
+<ul id="history"></ul>
+
+<button onclick="clearHistory()" class="clear-history">Clear</button>
+
+</div>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
